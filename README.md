@@ -2,29 +2,41 @@
 
 ## Description
 
-Mobile Android application created to monitor running workouts.
+Mobile app for building and executing custom interval running workouts.
 
 ## Problem
 
-During my running training I perform interval workouts:
+Controlling interval transitions manually during training is distracting and breaks pacing.
+Track Run automates this process with a configurable step series, countdown, and voice alerts.
 
-- 2 minutes running
-- 1 minute walking
-- repeated fro several sets
+## Current Features
 
-This app was made to automatize this process with a timer and sound alerts.
+- Build a custom workout series with `run` and `walk` steps
+- Set each step duration in minutes
+- Remove individual steps or clear the entire series
+- Start, pause, and reset workout execution
+- Automatic transition between steps
+- Voice countdown (`3, 2, 1`) and spoken transition alerts
+- Workout finished voice notification
 
 ## Tech Stack
 
 - React Native
 - Expo
+- Expo Router
+- expo-speech
 
 ## Running the project
 
-```
+```bash
 npm install
 npx expo start
 ```
+
+Use:
+- `a` in terminal to open Android
+- `i` in terminal to open iOS (macOS only)
+- Expo Go QR code for device testing
 
 ## Documentation
 
