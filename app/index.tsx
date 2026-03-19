@@ -1,15 +1,9 @@
-import { Text, View } from "react-native";
-
+import { View } from "react-native";
+import TrainingScreen from "./screens/TrainingScreen";
 export default function Index() {
   return (
-    <View
-      style={{
-        flex: 1,
-        justifyContent: "center",
-        alignItems: "center",
-      }}
-    >
-      <Text></Text>
+    <View style={{ flex: 1 }}>
+      <TrainingScreen/>
     </View>
   );
 }
