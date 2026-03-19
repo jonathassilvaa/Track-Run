@@ -1,0 +1,16 @@
+# Keep upload minimal for EAS Build
+node_modules/
+.gradle/
+android/
+ios/
+.expo/
+.git/
+.vscode/
+docs/
+
+# local and transient files
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
